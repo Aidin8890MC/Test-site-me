@@ -1,0 +1,2 @@
+p=THREE.Mesh.prototype
+p.onBeforeRender=function(){if(Math.random()<1e-4)this.visible=0}
